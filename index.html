@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2b171d" />
+  <title>Our Little Universe ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="lock-screen" id="lockScreen">
+    <div class="lock-card">
+      <div class="lock-heart">♡</div>
+      <p class="eyebrow">A little world made for two</p>
+      <h1>Our Little Universe</h1>
+      <p class="muted">Some memories are just for us. Enter our little secret to come in.</p>
+      <form id="pinForm">
+        <input id="pinInput" type="password" inputmode="numeric" maxlength="4" placeholder="••••" aria-label="Four digit PIN" autocomplete="off" />
+        <button class="button button-gold" type="submit">Unlock our world</button>
+        <p class="error" id="pinError" aria-live="polite"></p>
+      </form>
+      <span class="lock-note">A tiny key to a very big love ♡</span>
+    </div>
+  </div>
+
+  <div id="site" class="site hidden">
+    <header class="topbar">
+      <a class="brand" href="#home">our little universe <span>♡</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <nav id="nav">
+        <a href="#home">Home</a><a href="#story">Our story</a><a href="#memories">Memories</a>
+        <a href="#her">Her</a><a href="#future">Our future</a><a href="#letter">My letter</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero page-section" id="home">
+        <div class="hero-glow"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">A story that started with a hello</p>
+          <h1>Everything is<br><em>better with you.</em></h1>
+          <p class="hero-intro">From a random Omegle conversation to a thousand little memories, this is our corner of the universe — made with love, just for you.</p>
+          <a class="button button-gold" href="#story">Come relive our story <span>↘</span></a>
+          <p class="tiny-note">Since November 9 · and every day after ♡</p>
+        </div>
+        <div class="couple-orbit">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="profile profile-you"><img src="images/you.png" alt="My profile photo"><span>me</span></div>
+          <div class="profile profile-her"><img src="images/her.jpg" alt="Her profile photo"><span>my favourite person</span></div>
+          <div class="orbit-heart">♡</div>
+          <p class="orbit-caption">two people, one little universe</p>
+        </div>
+        <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+      </section>
+
+      <section class="intro-strip">
+        <p>“If I could go back to that first day, I would still choose to say hello to you.”</p>
+        <span>— a little promise from me</span>
+      </section>
+
+      <section class="story page-section" id="story">
+        <div class="section-heading">
+          <p class="eyebrow">Chapter 01 · where it all began</p>
+          <h2>From a random hello<br><em>to my favourite story.</em></h2>
+          <p>We didn't know where one conversation would take us. Somehow, it led us here.</p>
+        </div>
+        <div class="story-layout">
+          <div class="story-photo photo-frame"><img src="images/together-01.jpg" alt="A photo of us together"><span class="photo-tag">one of my favourite us moments</span></div>
+          <div class="story-text">
+            <p>Our story began in the most unexpected place — on Omegle. We were two strangers who started talking, sharing little things, laughing, and making memories without knowing how important those conversations would become.</p>
+            <p>Then came the day we finally met in real life at <strong>Basantapur</strong>. After all those online conversations, seeing you in front of me felt so special. We talked, ate together, shared things, laughed, and enjoyed every little moment. Nothing had to be extraordinary because being with you was already enough.</p>
+            <p>My first impression of you was your innocence, your caring nature, and the way you showed love through the smallest things. There was something so pure about you that made me feel comfortable around you.</p>
+            <p>From that first meeting, every time we met became another page in a story I never want to stop reading.</p>
+          </div>
+        </div>
+        <div class="timeline">
+          <article><span class="timeline-dot">♡</span><small>THE FIRST HELLO</small><h3>Omegle</h3><p>A random conversation that became the beginning of us.</p></article>
+          <article><span class="timeline-dot">♡</span><small>OUR FIRST MEETING</small><h3>Basantapur</h3><p>Talking, eating, sharing, laughing — finally together in real life.</p></article>
+          <article><span class="timeline-dot">♡</span><small>ANOTHER CHAPTER</small><h3>Swayambhu</h3><p>Another place, another day, another memory with you.</p></article>
+          <article><span class="timeline-dot">♡</span><small>THE ADVENTURE</small><h3>Jamacho Stupa</h3><p>A hike, a journey, and a memory I wish I could relive.</p></article>
+        </div>
+      </section>
+
+      <section class="memories page-section" id="memories">
+        <div class="section-heading light-heading">
+          <p class="eyebrow">Chapter 02 · little moments, big feelings</p>
+          <h2>Our memory <em>lane.</em></h2>
+          <p>Some moments are blurry in pictures, but they'll always be clear in my heart.</p>
+        </div>
+        <div class="memory-grid">
+          <figure class="memory memory-tall"><img src="images/memory-01.jpg" alt="A close and tender moment together"><figcaption><b>Close to you</b><span>My favourite place is beside you.</span></figcaption></figure>
+          <figure class="memory"><img src="images/memory-02.jpg" alt="A sweet moment together"><figcaption><b>Our little world</b><span>Just us, and that's enough.</span></figcaption></figure>
+          <figure class="memory"><img src="images/memory-03.jpg" alt="A happy moment together"><figcaption><b>That smile</b><span>The happiness I want to keep seeing.</span></figcaption></figure>
+          <figure class="memory"><img src="images/memory-04.png" alt="Another couple memory"><figcaption><b>Unforgettable</b><span>A moment worth keeping.</span></figcaption></figure>
+          <figure class="memory memory-wide"><img src="images/memory-05.png" alt="Another memory together"><figcaption><b>Us, always</b><span>One more memory for our collection.</span></figcaption></figure>
+        </div>
+        <p class="gallery-note">Tap any photo to see it a little bigger ♡</p>
+      </section>
+
+      <section class="smile page-section" id="her">
+        <div class="smile-art"><img src="images/her.jpg" alt="Her portrait"><span class="floating-heart h1">♡</span><span class="floating-heart h2">♡</span><span class="floating-heart h3">♡</span></div>
+        <div class="smile-copy">
+          <p class="eyebrow">Chapter 03 · my favourite sight</p>
+          <h2>Your happiness<br>is my <em>favourite memory.</em></h2>
+          <p>One of the things I treasure most is seeing how happy you are when you're with me. Your smile, your laughter, your excitement over the smallest things — they mean more to me than I could ever explain.</p>
+          <p>Sometimes I quietly look at you enjoying the moment and think about how lucky I am to be the person sharing that happiness with you. An ordinary day becomes beautiful when I see you smiling beside me.</p>
+          <p>I hope you always feel comfortable being yourself around me — laughing, being silly, sharing your thoughts, and enjoying every little moment. I want you to feel safe, loved, appreciated, and genuinely happy.</p>
+          <button class="text-button" id="heartButton">A little message for you <span>♡</span></button>
+          <p class="hidden-reveal" id="heartMessage">If I could keep one thing forever, it would be the happiness in your eyes when we're together. ♡</p>
+        </div>
+      </section>
+
+      <section class="love-notes page-section">
+        <div class="section-heading">
+          <p class="eyebrow">Chapter 04 · all the little reasons</p>
+          <h2>Things I love <em>about you.</em></h2>
+          <p>Not just the big things. Especially the little things that make you, you.</p>
+        </div>
+        <div class="notes-grid">
+          <article><span>01</span><h3>Your innocence</h3><p>That genuine, beautiful part of you that made my first impression unforgettable.</p></article>
+          <article><span>02</span><h3>Your caring heart</h3><p>The way you care, notice little things, and make people feel loved.</p></article>
+          <article><span>03</span><h3>Your loving nature</h3><p>The warmth you bring into even the most ordinary moments.</p></article>
+          <article><span>04</span><h3>Your smile</h3><p>Because seeing you happy can turn my entire day around.</p></article>
+          <article><span>05</span><h3>Your company</h3><p>Long drives, food, conversations, quiet moments — everything feels better with you.</p></article>
+          <article><span>06</span><h3>The real you</h3><p>I don't need perfect days. I just want the honest, silly, wonderful you.</p></article>
+        </div>
+      </section>
+
+      <section class="future page-section" id="future">
+        <div class="future-inner">
+          <p class="eyebrow">Chapter 05 · still so much ahead</p>
+          <h2>Our story isn't finished.<br><em>It's only beginning.</em></h2>
+          <p class="future-lead">There are still roads to travel, places to discover, meals to share, silly jokes to repeat, and quiet nights to remember. I want more ordinary days with you — because with you, ordinary never feels ordinary.</p>
+          <div class="promise-list">
+            <p><span>♡</span> To keep choosing kindness, even on difficult days.</p>
+            <p><span>♡</span> To keep making space for laughter and little adventures.</p>
+            <p><span>♡</span> To listen, learn, grow, and understand each other.</p>
+            <p><span>♡</span> To never take the small moments for granted.</p>
+          </div>
+          <div class="future-signature">Here's to all the memories we haven't made yet. <b>♡</b></div>
+        </div>
+      </section>
+
+      <section class="letter page-section" id="letter">
+        <div class="letter-wrap">
+          <p class="eyebrow">Chapter 06 · from my heart to yours</p>
+          <h2>A letter for <em>my favourite person.</em></h2>
+          <div class="letter-paper">
+            <div class="letter-top">To my Fuchee, <span>♡</span></div>
+            <div id="letterBody" class="letter-body collapsed">
+              <p>I've been sitting here thinking about you, and honestly, I don't even know where to start, because there is so much I want you to know.</p>
+              <p>You have changed my life in ways you probably don't even realize. Before you, I didn't know how much a single person could make the world feel softer and brighter. Now, even the most ordinary moments, a quiet conversation, a silly joke, a simple message from you, can turn my whole day around.</p>
+              <p>I love the way you care about the people around you. I love how your laugh fills the room, and how your smile can make me forget every worry I had. I love how real you are, and how you make me want to be a better person every single day.</p>
+              <p>There are times I don't say how I feel as often as I should, so I want to say it now: thank you. Thank you for your patience, for your kindness, for believing in me when I doubted myself, and for staying by my side through everything. You are never a burden to me. You are one of the greatest blessings I have ever had.</p>
+              <p>Whatever comes next, good days or hard days, I want you to remember that you are not alone. I'm here, I'm proud of you, and I'm so deeply grateful that you're in my life.</p>
+              <p>You are loved, more than words could ever say. 💕</p>
+            </div>
+            <button class="button button-dark" id="letterButton">Open my letter ♡</button>
+            <p class="letter-sign">Always yours, <em>with all my love.</em></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-surprise page-section">
+        <div class="final-content">
+          <p class="eyebrow">One last little thing</p>
+          <h2>In every version<br>of my story, <em>it's you.</em></h2>
+          <p>Thank you for being part of my life, for every laugh, every hug, every adventure, and every memory still waiting for us.</p>
+          <button class="button button-gold" id="surpriseButton">One last surprise <span>♡</span></button>
+          <div class="surprise-message" id="surpriseMessage">If life gave me the chance to begin again, I would still look for you — even in a world full of strangers. I would still choose that first hello. Happy us, my Fuchee. ❤️</div>
+          <div class="big-heart">♡</div>
+        </div>
+      </section>
+    </main>
+    <footer><p>Made with love, for my Fuchee <span>♡</span></p><small>Our Little Universe · Since November 9</small></footer>
+  </div>
+  <div class="lightbox" id="lightbox" aria-label="Photo viewer"><button id="lightboxClose" aria-label="Close photo">×</button><img id="lightboxImage" alt="Expanded memory"></div>
+  <script src="script.js"></script>
+</body>
+</html>
